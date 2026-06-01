@@ -1,0 +1,7 @@
+/stage_2_test_images
+/stage_2_train_images
+/logs
+/Processed-Heart-Detection
+.ipynb_checkpoints
+__pycache__
+weight.ckpt
